@@ -18,9 +18,9 @@ I design and build practical, free-to-use products: student tools, creator softw
 | **[Orbital Agent](https://github.com/khalidhasan11/orbital-agent)** | Windows desktop AI assistant controlled by voice or chat in English, Bangla, and roman Bangla. Offline built-in brain, optional connected AI, local voice, self-updates via GitHub Releases. *(In development)* | [Latest release](https://github.com/khalidhasan11/orbital-agent/releases/latest) |
 | **[Video Studio](https://github.com/khalidhasan11/video-studio)** | Free AI video studio in the browser — explainer and Bangla cartoon story in 5 steps, with AI plan, images, voice, and render. | [Live site](https://khalidhasan11.github.io/video-studio/) |
 | **[MarketPilot AI](https://github.com/khalidhasan11/marketpilot-ai)** | Live market intelligence with ensemble signals, honest backtesting, and paper trading. Free data only. | [Live site](https://khalidhasan11.github.io/marketpilot-ai/) |
-| **[Duo World: Puzzle Voyage](https://github.com/khalidhasan11/duo-world)** | Co-op puzzle game in the browser — offline solo mode, 10 levels. | [Play](https://khalidhasan11.github.io/duo-world/) |
+| **[Crypto Signal](https://github.com/khalidhasan11/crypto-signal)** | Live crypto Buy/Sell technical ratings fused with real-time news sentiment. Free, no sign-up. | [Live site](https://khalidhasan11.github.io/crypto-signal/) |
 
-Also: **[Orbital Brain](https://github.com/khalidhasan11/orbital-brain)** — the offline brain package for Orbital Agent · **[Crypto Signal](https://github.com/khalidhasan11/crypto-signal)** — live crypto technical ratings with news sentiment.
+Also: **[Orbital Brain](https://github.com/khalidhasan11/orbital-brain)** — the offline brain package for Orbital Agent.
 
 ## Tech Stack
 
