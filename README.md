@@ -1,4 +1,4 @@
-# Hi, I'm Khalid Hasan Bhuiyan 👋
+# Hi, I'm Md. Khalid Hasan Bhuiyan Shezan 👋
 
 **General Management major, MIS minor** at Independent University, Bangladesh (IUB), based in Dhaka.
 
