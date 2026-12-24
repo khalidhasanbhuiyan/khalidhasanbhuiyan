@@ -1,22 +1,39 @@
-# Hi, I'm Md. Khalid Hasan Bhuiyan Shezan 👋
+# Md. Khalid Hasan Bhuiyan Shezan
 
-Student at Independent University, Bangladesh (IUB), based in Dhaka.
+**Building free tools for students and creators — where business, technology, and AI meet.**
 
-I build free, practical tools for students and creators — where business, technology, and AI meet. Everything here is free to use: no accounts, no paywalls where I can help it.
+Student at Independent University, Bangladesh (IUB) · Dhaka, Bangladesh
 
-## Featured projects
+---
 
-- 🎓 **[CampusKit](https://github.com/khalidhasan11/campuskit)** — free, offline-first student productivity PWA: class routine, attendance tracker, CGPA calculator, exam countdown, study timer and notes. No account, no ads. → [Live app](https://khalidhasan11.github.io/campuskit/)
-- 🎬 **[Video Studio](https://github.com/khalidhasan11/video-studio)** — free AI video studio in the browser: explainer + Bangla cartoon story in 5 steps, with AI plan, images, voice and render. → [Live site](https://khalidhasan11.github.io/video-studio/)
-- 🛰️ **[Orbital Agent](https://github.com/khalidhasan11/orbital-agent)** — Windows desktop AI assistant you control by voice or chat in English, Bangla and roman Bangla. Small built-in offline brain, optional connected AI providers, local voice, floating orb UI, and self-updates via GitHub Releases (Go + WebView2). Actively in development. → [Latest release](https://github.com/khalidhasan11/orbital-agent/releases/latest) · Brain package: [orbital-brain](https://github.com/khalidhasan11/orbital-brain)
-- 📈 **[MarketPilot AI](https://github.com/khalidhasan11/marketpilot-ai)** — live market intelligence with ensemble signals, honest backtesting and paper trading. Free data only.
-- 🎮 **[Duo World: Puzzle Voyage](https://github.com/khalidhasan11/duo-world)** — co-op puzzle game in the browser (offline solo, 10 levels). → [Play](https://khalidhasan11.github.io/duo-world/)
+## About
 
-## What I work with
+I design and build practical, free-to-use products: student tools, creator software, and AI assistants. My focus is simple — solve a real everyday problem, keep it free, and make it usable by anyone without an account or a paywall.
 
-TypeScript · JavaScript · Python · Go · HTML/CSS · PWAs · GitHub Pages · AI tools & automation
+## Featured Projects
+
+| Project | What it is | Links |
+|---|---|---|
+| **[CampusKit](https://github.com/khalidhasan11/campuskit)** | Free, offline-first student productivity PWA — class routine, attendance tracker, CGPA calculator, exam countdown, study timer, notes. No account, no ads. | [Live app](https://khalidhasan11.github.io/campuskit/) |
+| **[Orbital Agent](https://github.com/khalidhasan11/orbital-agent)** | Windows desktop AI assistant controlled by voice or chat in English, Bangla, and roman Bangla. Offline built-in brain, optional connected AI, local voice, self-updates via GitHub Releases. *(In development)* | [Latest release](https://github.com/khalidhasan11/orbital-agent/releases/latest) |
+| **[Video Studio](https://github.com/khalidhasan11/video-studio)** | Free AI video studio in the browser — explainer and Bangla cartoon story in 5 steps, with AI plan, images, voice, and render. | [Live site](https://khalidhasan11.github.io/video-studio/) |
+| **[MarketPilot AI](https://github.com/khalidhasan11/marketpilot-ai)** | Live market intelligence with ensemble signals, honest backtesting, and paper trading. Free data only. | [Live site](https://khalidhasan11.github.io/marketpilot-ai/) |
+| **[Duo World: Puzzle Voyage](https://github.com/khalidhasan11/duo-world)** | Co-op puzzle game in the browser — offline solo mode, 10 levels. | [Play](https://khalidhasan11.github.io/duo-world/) |
+
+Also: **[Orbital Brain](https://github.com/khalidhasan11/orbital-brain)** — the offline brain package for Orbital Agent · **[Crypto Signal](https://github.com/khalidhasan11/crypto-signal)** — live crypto technical ratings with news sentiment.
+
+## Tech Stack
+
+**Languages:** TypeScript · JavaScript · Python · Go · HTML/CSS
+**Building:** Progressive Web Apps · Desktop apps (WebView2) · Browser games · AI tools & automation
+**Shipping:** GitHub Pages · GitHub Releases · Offline-first design
+
+## Currently
+
+- Developing **Orbital Agent** — Bangla-first voice control for Windows
+- Improving **CampusKit** and **Video Studio** based on real student/creator use
 
 ## Connect
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/khalid-hasan-bhuiyan/)
-- 📍 Dhaka, Bangladesh
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-khalid--hasan--bhuiyan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khalid-hasan-bhuiyan/)
+[![GitHub](https://img.shields.io/badge/GitHub-khalidhasan11-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/khalidhasan11)
