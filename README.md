@@ -1,8 +1,8 @@
 # Hi, I'm Md. Khalid Hasan Bhuiyan Shezan 👋
 
-**General Management major, MIS minor** at Independent University, Bangladesh (IUB), based in Dhaka.
+Student at Independent University, Bangladesh (IUB), based in Dhaka.
 
-I build free, practical tools for students and creators — where business, management information systems, and AI meet. Everything here is free to use: no accounts, no paywalls where I can help it.
+I build free, practical tools for students and creators — where business, technology, and AI meet. Everything here is free to use: no accounts, no paywalls where I can help it.
 
 ## Featured projects
 
