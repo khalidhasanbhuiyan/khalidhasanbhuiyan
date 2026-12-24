@@ -17,8 +17,6 @@ I design and build practical, free-to-use products: student tools, creator softw
 | **[CampusKit](https://github.com/khalidhasan11/campuskit)** | Free, offline-first student productivity PWA — class routine, attendance tracker, CGPA calculator, exam countdown, study timer, notes. No account, no ads. | [Live app](https://khalidhasan11.github.io/campuskit/) |
 | **[Orbital Agent](https://github.com/khalidhasan11/orbital-agent)** | Windows desktop AI assistant controlled by voice or chat in English, Bangla, and roman Bangla. Offline built-in brain, optional connected AI, local voice, self-updates via GitHub Releases. *(In development)* | [Latest release](https://github.com/khalidhasan11/orbital-agent/releases/latest) |
 | **[Video Studio](https://github.com/khalidhasan11/video-studio)** | Free AI video studio in the browser — explainer and Bangla cartoon story in 5 steps, with AI plan, images, voice, and render. | [Live site](https://khalidhasan11.github.io/video-studio/) |
-| **[MarketPilot AI](https://github.com/khalidhasan11/marketpilot-ai)** | Live market intelligence with ensemble signals, honest backtesting, and paper trading. Free data only. | [Live site](https://khalidhasan11.github.io/marketpilot-ai/) |
-| **[Crypto Signal](https://github.com/khalidhasan11/crypto-signal)** | Live crypto Buy/Sell technical ratings fused with real-time news sentiment. Free, no sign-up. | [Live site](https://khalidhasan11.github.io/crypto-signal/) |
 
 Also: **[Orbital Brain](https://github.com/khalidhasan11/orbital-brain)** — the offline brain package for Orbital Agent.
 
