@@ -30,8 +30,8 @@ Also: **[Orbital Brain](https://github.com/khalidhasan11/orbital-brain)** — th
 
 ## Currently
 
-- Developing **Orbital Agent** — Bangla-first voice control for Windows
-- Improving **CampusKit** and **Video Studio** based on real student/creator use
+- **Orbital Agent** — engineering a voice-first desktop assistant for Windows with native Bangla, English, and roman Bangla support
+- **CampusKit & Video Studio** — iterating on both products through continuous feedback from students and creators
 
 ## Connect
 
