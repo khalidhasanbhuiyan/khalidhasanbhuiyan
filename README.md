@@ -1,4 +1,4 @@
-# Md. Khalid Hasan Bhuiyan Shezan
+# Khalid Hasan — Md. Khalid Hasan Bhuiyan Shezan
 
 **Building free tools for students and creators — where business, technology, and AI meet.**
 
@@ -8,9 +8,9 @@ Student at Independent University, Bangladesh (IUB) · Dhaka, Bangladesh
 
 ---
 
-## About
+## About Khalid Hasan
 
-I design and build practical, free-to-use products: student tools, creator software, and AI assistants. My focus is simple — solve a real everyday problem, keep it free, and make it usable by anyone without an account or a paywall.
+I am **Khalid Hasan** (Md. Khalid Hasan Bhuiyan Shezan), a student at Independent University, Bangladesh (IUB) in Dhaka. I design and build practical, free-to-use products: student tools, creator software, and AI assistants. My focus is simple — solve a real everyday problem, keep it free, and make it usable by anyone without an account or a paywall.
 
 ## Featured Projects
 
