@@ -17,7 +17,7 @@ I am **Khalid Hasan** (Md. Khalid Hasan Bhuiyan Shezan), a student at Independen
 | Project | What it is | Links |
 |---|---|---|
 | **[CampusKit](https://github.com/khalidhasanbhuiyan/campuskit)** | Free, offline-first student productivity PWA — class routine, attendance tracker, CGPA calculator, exam countdown, study timer, notes. No account, no ads. | [Live app](https://khalidhasanbhuiyan.github.io/campuskit/) |
-| **[Orbital Agent](https://github.com/khalidhasanbhuiyan/orbital-agent)** | A small floating AI assistant for your Windows computer — voice or chat in English, Bangla, and roman Bangla offline — all languages with the Muse AI brain connected — with fast Bangla commands. Liquid Glass light/dark/system themes, guide circle, Privacy Lens, manual GUI control with a visible cursor, offline built-in Orbital Brain, optional connected AI brains, local voice, and one-button self-updates via GitHub Releases. *(In development)* | [Live site](https://khalidhasanbhuiyan.github.io/orbital-agent/) · [Latest release](https://github.com/khalidhasanbhuiyan/orbital-agent/releases/latest) |
+| **[Orbital Agent](https://github.com/khalidhasanbhuiyan/orbital-agent)** | A small floating AI assistant for your Windows computer — voice or chat in English, Bangla, and roman Bangla offline — all languages connected with your Muse AI — with fast Bangla commands. Liquid Glass light/dark/system themes, guide circle, Privacy Lens, manual GUI control with a visible cursor, offline built-in Orbital Brain, optional connected AI brains, local voice, and one-button self-updates via GitHub Releases. *(In development)* | [Live site](https://khalidhasanbhuiyan.github.io/orbital-agent/) · [Latest release](https://github.com/khalidhasanbhuiyan/orbital-agent/releases/latest) |
 | **[PostNest Mail](https://github.com/khalidhasanbhuiyan/postnest-mail)** | Free temporary email service — instant disposable inbox with secret-code restore and Google login, built on Cloudflare Workers. | [Live site](https://postnest.cc.cd) |
 | **[Video Studio](https://github.com/khalidhasanbhuiyan/video-studio)** | Free AI video studio in the browser — explainer and Bangla cartoon story in 5 steps, with AI plan, images, voice, and render. | [Live site](https://khalidhasanbhuiyan.github.io/video-studio/) |
 
@@ -31,7 +31,7 @@ Also: **[Orbital Brain](https://github.com/khalidhasanbhuiyan/orbital-brain)** �
 
 ## Currently
 
-- **Orbital Agent** — engineering a voice-first floating AI assistant for Windows with Liquid Glass themes, guide circle, Privacy Lens, fast Bangla commands, and manual GUI control in Bangla, English, and roman Bangla offline, all languages with Muse connected
+- **Orbital Agent** — engineering a voice-first floating AI assistant for Windows with Liquid Glass themes, guide circle, Privacy Lens, fast Bangla commands, and manual GUI control in Bangla, English, and roman Bangla offline, all languages connected with your Muse AI
 - **CampusKit & Video Studio** — iterating on both products through continuous feedback from students and creators
 
 ## Connect
